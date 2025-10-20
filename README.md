@@ -139,14 +139,4 @@ Content-Type: application/json
 }
 ```
 
----
 
-## 🖼️ Evidencias visuales
-
-**Interfaz Desktop:**
-
-![Desktop](ruta/a/captura-desktop.png)
-
-**Interfaz Móvil:**
-
-![Móvil](ruta/a/captura-movil.png)
